@@ -125,7 +125,7 @@ edentv/
 4. **AI, data, and design tools**: research, analysis, simulation, and system work
 
 ### Multimedia
-Films, the podcast series, motion studies, and live sessions live on `/pages/multimedia`. Podcasts are a format of that lab, at `#podcasts`. Former podcast URLs redirect there.
+Films, the podcast series, motion studies, and live sessions live on `/pages/multimedia`. There is no separate podcasts page.
 
 ## Deployment
 
@@ -186,7 +186,7 @@ This is a static website designed for Cloudflare Pages deployment:
 
 - Homepage: `/index.html`
 - Apps: `/pages/apps.html`
-- Multimedia: `/pages/multimedia.html` (podcast series at `#podcasts`)
+- Multimedia: `/pages/multimedia.html`
 - Developer Docs: `/pages/developer-docs.html`
 - About: `/pages/about.html`
 - Privacy Policy (Platform): `/legal/privacy-policy.html`
