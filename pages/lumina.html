@@ -1,23 +1,99 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Lumina Design Showcase — EdenTV</title>
-<meta name="description" content="Explore Lumina at EdenTV: a studio experiment in design tokens, visual styles, geometry, and motion.">
-<link rel="icon" href="/assets/brand/etv-favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/lumina/showcase.css?v=20261002a">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Codex - EdenTV Creator Studio</title>
+    <meta name="description" content="Lumina Codex is a framework-independent design system published as @xlumina/system. It provides tokens, three era themes, light and dark schemes, layout decisions, and a feedback CLI.">
+    <link rel="stylesheet" href="../css/styles.css?v=20261002">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="../assets/brand/etv-favicon.svg">
 <!-- generated site metadata -->
 <link rel="canonical" href="https://edentv.us/pages/lumina">
 <!-- /generated site metadata -->
 </head>
-<body><main class="showcase-shell">
-<nav class="showcase-links" aria-label="Studio navigation"><a href="/">EdenTV · Creator Studio</a><a href="/pages/apps#tools">← Apps &amp; Projects</a></nav>
-<header class="showcase-header"><p class="lumina-kicker">Studio experiment · Lumina</p><h1>One composition.<br>Different expressions.</h1>
-<p>Lumina is a design system for tokens, themes, layout decisions, and feedback. This interactive study explores how balance, contrast, rhythm, and unity change through color, geometry, and motion.</p>
-<p>Choose a principle, then compare the three visual styles. The scene uses a lighter rendering mode on small screens and responds to your device’s reduced-motion preference.</p>
-<div class="showcase-links"><a href="https://www.npmjs.com/package/@xlumina/system">View the design system package ↗</a></div></header>
-<div id="lumina-showcase"><p>Loading the interactive study…</p></div>
-<noscript><p>The interactive study needs JavaScript. The design system package is available through the link above.</p></noscript>
-<section class="showcase-notes"><h2>What this study explores</h2><p>The experiment separates a shared composition from its visual treatment. Atelier uses warm light and soft surfaces; Memphis adds playful color; Cyber-Brutalist emphasizes hard edges and contrast.</p><p>The aim is to learn where expressive design supports an experience and where it distracts. This showcase lives in the studio so the personal portfolio can stay focused on work, experience, and outcomes.</p></section>
-<footer class="showcase-notes"><a href="/pages/apps">Explore more studio projects →</a></footer>
-</main><script type="module" src="/assets/lumina/showcase.js?v=20261002a"></script></body></html>
+<body>
+    <nav class="navbar site-header" data-component="site-header" aria-label="Primary navigation">
+        <div class="nav-container site-header__container">
+            <a href="/" class="nav-brand site-brand" data-component="site-brand">
+                <span class="brand-name">EdenTV</span>
+                <span class="tagline site-brand__tagline">Creator Studio</span>
+            </a>
+            <div id="primary-navigation" class="nav-menu site-nav" data-component="site-nav">
+                <a href="/" class="nav-link site-nav__link">Home</a>
+                <a href="/pages/apps" class="nav-link site-nav__link active">Apps</a>
+                <a href="/pages/podcasts" class="nav-link site-nav__link">Podcasts</a>
+                <a href="/pages/multimedia" class="nav-link site-nav__link">Multimedia</a>
+                <a href="/pages/developer-docs" class="nav-link site-nav__link">Documents</a>
+                <a href="/pages/about" class="nav-link site-nav__link">About</a>
+            </div>
+            <button type="button" class="nav-toggle site-nav__toggle" data-component="site-nav-toggle" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <header class="sub-hero dark site-hero" data-component="page-hero">
+        <div class="container narrow">
+            <p class="eyebrow ds-eyebrow">Published system · Lumina Codex</p>
+            <h1>A design system a product can adopt without taking on a framework.</h1>
+            <p>Lumina Codex is the shared design brain behind EdenTV’s software. Published as <a href="https://www.npmjs.com/package/@xlumina/system">@xlumina/system</a>, it carries tokens, era themes, light and dark schemes, layout decisions, and a feedback CLI. The package has no runtime. A site or app reads those decisions and applies them in its own stack.</p>
+            <div class="hero-cta">
+                <a href="https://www.npmjs.com/package/@xlumina/system" class="btn ds-button btn-primary">View the npm package</a>
+                <a href="/pages/apps#tools" class="btn ds-button btn-link">Back to research &amp; design</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="section site-section" aria-labelledby="era-range-heading">
+        <div class="container">
+            <div class="about-content-section">
+                <h2 id="era-range-heading">Era range</h2>
+                <p class="lead-text">An era is the atmosphere a product adopts. Lumina ships three. Each one shifts accent, glow, and background tone while the underlying tokens stay in place. Light and dark are a separate choice.</p>
+            </div>
+            <div class="approach-list">
+                <article class="approach-item-clean ds-card">
+                    <h3>Atelier</h3>
+                    <p>Warm luminous fog. The default era: warm light and a restrained accent.</p>
+                </article>
+                <article class="approach-item-clean ds-card">
+                    <h3>Memphis</h3>
+                    <p>Playful voltage. The same system with punchier color and a lighter mood.</p>
+                </article>
+                <article class="approach-item-clean ds-card">
+                    <h3>Cyber-Brutalist</h3>
+                    <p>Wireframe tension. Sharper geometry and a colder tone.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer site-footer" data-component="site-footer">
+        <div class="container">
+            <div class="footer-content site-footer__content">
+                <div class="footer-brand site-footer__brand">
+                    <h3>EdenTV</h3>
+                    <p>Creating thoughtful digital experiences.</p>
+                </div>
+                <div class="footer-links site-footer__links">
+                    <div class="footer-section site-footer__section">
+                        <h4>Explore</h4>
+                        <a href="/pages/apps">Apps</a>
+                        <a href="/pages/about">About</a>
+                    </div>
+                    <div class="footer-section site-footer__section">
+                        <h4>Lumina</h4>
+                        <a href="https://www.npmjs.com/package/@xlumina/system">@xlumina/system</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom site-footer__bottom">
+                <p>&copy; 2026 EdenTV. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>
