@@ -18,8 +18,7 @@ edentv/
 │       └── etv-favicon.svg               # EdenTV Etv browser icon
 ├── pages/
 │   ├── apps.html             # Apps showcase page
-│   ├── podcasts.html         # Podcasts page (coming soon)
-│   ├── multimedia.html       # Multimedia page (coming soon)
+│   ├── multimedia.html       # Films, podcast series, motion, and interactive work
 │   ├── developer-docs.html   # Developer documentation hub
 │   └── about.html            # About EdenTV page
 ├── legal/
@@ -62,7 +61,7 @@ edentv/
 - Page artwork is stored as optimized WebP in `assets/artwork/`
 
 ### `/pages/` - Main Content Pages
-- All main website pages (apps, podcasts, multimedia, docs, about)
+- All main website pages (apps, multimedia, docs, about). Podcasts are a format on the multimedia page.
 - Pages that showcase platform content
 
 ### `/legal/` - Legal & Compliance
@@ -125,9 +124,8 @@ edentv/
 3. **Web products**: browser and full-stack projects with local source
 4. **AI, data, and design tools**: research, analysis, simulation, and system work
 
-### Coming Soon
-- **Podcasts**: Page structure ready, content in development
-- **Multimedia**: Page structure ready, content in development
+### Multimedia
+Films, the podcast series, motion studies, and live sessions live on `/pages/multimedia`. Podcasts are a format of that lab, at `#podcasts`. Former podcast URLs redirect there.
 
 ## Deployment
 
@@ -188,8 +186,7 @@ This is a static website designed for Cloudflare Pages deployment:
 
 - Homepage: `/index.html`
 - Apps: `/pages/apps.html`
-- Podcasts: `/pages/podcasts.html`
-- Multimedia: `/pages/multimedia.html`
+- Multimedia: `/pages/multimedia.html` (podcast series at `#podcasts`)
 - Developer Docs: `/pages/developer-docs.html`
 - About: `/pages/about.html`
 - Privacy Policy (Platform): `/legal/privacy-policy.html`

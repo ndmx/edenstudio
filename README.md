@@ -29,8 +29,7 @@ edentv/
 │       └── etv-favicon.svg   # EdenTV Etv browser icon
 ├── pages/
 │   ├── apps.html             # Apps showcase
-│   ├── podcasts.html         # Podcasts (coming soon)
-│   ├── multimedia.html       # Multimedia (coming soon)
+│   ├── multimedia.html       # Films, podcasts, motion, and interactive work
 │   ├── developer-docs.html   # Documentation hub
 │   └── about.html            # About page
 ├── legal/
